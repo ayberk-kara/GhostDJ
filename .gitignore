@@ -1,0 +1,4 @@
+venv
+.idea
+music/*.mp3
+!music/README.md
